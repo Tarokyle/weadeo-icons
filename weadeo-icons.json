@@ -1,0 +1,10 @@
+{
+  "name": "Weadeo",
+  "description": "Weadeo 图标包",
+  "icons": [
+    {
+      "name": "Weadeo",
+      "url": "https://raw.githubusercontent.com/Tarokyle/weadeo-icons/main/weadeo.png"
+    }
+  ]
+}
